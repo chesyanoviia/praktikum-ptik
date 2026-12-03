@@ -1,0 +1,65 @@
+Pertemuan 2: Melacak perubahan dan sinkronisasi 
+
+PENGENALAN GIT DAN ALUR KERJA - PERTEMUAN 2
+MELACAK PERUBAHAN DAN SINKRONISASI
+
+1. MELACAK PERUBAHAN
+
+Git bermanfaat ketika file proyek mengalami perubahan. Pada latihan ini, mahasiswa mengubah README.md dan menyimpan perubahan sebagai commit kedua.
+
+Langkah-langkah:
+
+a. Ubah file README.md
+Tambahkan bagian berikut:
+## Riwayat Praktikum
+- Pertemuan ini: belajar dasar Git
+- Target: memahami add, commit, log, dan push
+
+b. Periksa perubahan
+- git status : menampilkan status file.
+- git diff : memperlihatkan isi perubahan yang belum dimasukkan ke staging.
+
+c. Simpan perubahan kedua
+git add README.md
+git commit -m "Menambahkan riwayat praktikum"
+
+d. Tampilkan riwayat commit
+git log --oneline
+
+Mahasiswa seharusnya melihat minimal dua commit: commit pertama untuk membuat README dan commit kedua untuk menambahkan riwayat praktikum.
+
+Alur utama: git status -> git add -> git commit
+
+2. SINKRONISASI DENGAN GITHUB
+
+Setelah repository online dibuat, GitHub akan menampilkan alamat repository. Bentuknya kurang lebih:
+https://github.com/username/praktikum-ptik.git
+
+Pastikan terminal masih berada di folder proyek lokal. Jalankan perintah berikut secara berurutan:
+
+git branch -M main
+git remote add origin https://github.com/username/praktikum-ptik.git
+git push -u origin main
+
+Penjelasan perintah:
+- git branch -M main: menetapkan nama branch utama menjadi main.
+- git remote add origin URL: menambahkan alamat repository GitHub dengan nama remote origin.
+- git push -u origin main: mengirim branch main ke GitHub dan menetapkan upstream untuk push berikutnya.
+
+Jika diminta autentikasi, ikuti proses login yang ditampilkan oleh Git Credential Manager atau browser. Jangan membagikan token atau kata sandi kepada orang lain.
+
+Verifikasi hasil:
+Buka halaman repository GitHub di browser dan pastikan file README.md muncul. Periksa juga apakah riwayat commit telah terlihat.
+
+3. PERINTAH TAMBAHAN
+
+- git remote -v : Melihat alamat remote yang terhubung.
+- git push : Mengirim commit terbaru ke remote setelah upstream ditetapkan.
+- git pull : Mengambil dan menggabungkan perubahan dari remote.
+- git clone URL : Menyalin repository remote ke komputer lokal.
+
+4. PEMECAHAN MASALAH UMUM
+
+- remote origin already exists: Periksa git remote -v. Jika URL salah, gunakan git remote set-url origin URL.
+- Authentication failed: Ikuti login melalui browser atau credential manager. GitHub tidak menerima password akun sebagai autentikasi Git melalui HTTPS.
+- Push rejected / non-fast-forward: Repository remote mungkin memiliki commit yang belum ada di lokal. Untuk pemula, pastikan repository GitHub dibuat kosong sejak awal.

@@ -1,0 +1,34 @@
+Pertemuan 1: Pengenalan Git dan alur kerja 
+
+PENGENALAN GIT DAN ALUR KERJA
+
+1. PENGENALAN GIT
+
+Git adalah sistem pengelola versi yang mencatat perubahan pada file proyek. Dengan Git, pengguna dapat mengetahui perubahan yang pernah dilakukan, menyimpan titik versi (commit), dan memeriksa versi sebelumnya.
+
+Git berjalan secara lokal; GitHub adalah layanan berbasis web untuk menyimpan repository dan berkolaborasi.
+
+Perbedaan Git dan GitHub:
+- Git adalah sistem Version Control yang berjalan di komputer lokal.
+- GitHub adalah layanan berbasis web untuk menyimpan repository secara online.
+
+2. ALUR KERJA GIT
+
+Alur kerja Git terdiri dari 4 tahap:
+
+a. Working Directory
+Membuat atau mengubah file.
+
+b. Staging Area
+Memilih perubahan dengan perintah git add.
+
+c. Local Repository
+Menyimpan snapshot dengan perintah git commit.
+
+d. GitHub
+Menyinkronkan secara online dengan perintah git push.
+
+Alur: file dikerjakan di Working Directory, perubahan dipilih ke Staging Area, disimpan sebagai commit di Local Repository, lalu dikirim ke GitHub dengan push.
+
+Urutan utama:
+git status -> git add -> git commit -> git push
